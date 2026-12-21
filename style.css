@@ -1,0 +1,106 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  text-align: center;
+  background-color: #CEC2EB;
+
+}
+header{
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px ;
+  height: 90px;
+}
+.logo{
+  margin-left: 20%;
+}
+nav a{
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+}
+.card{
+  width: 400px;
+  border: 2px solid white;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 40px auto;
+  text-align: left;
+  }
+#checkBtn{
+
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 70px;
+
+}
+#password{
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid#ccc;
+  border-radius: 8px;
+}
+.checklist li {
+  list-style: none;
+  color: grey;
+}
+.checklist li::before {
+  content: "⚪"; /* pehle grey gol */
+  margin-right: 8px;
+}
+.checklist li.done {
+  color: green;
+  font-weight: bold;
+}
+.checklist li.done::before {
+  content: "✅"; /* shart poori hote hi green tick */
+}
+.tips{
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+
+}
+.meter{
+  display: flex;
+  gap: 5px;
+  margin: 10px 0 ;
+}
+
+.bar{
+  height: 8px;
+  width: 60px;
+  background: #e5e0f0;
+  border-radius: 10px;
+}
+.circle{
+  width: 22px;
+  height: 22px;
+  background:#999;
+  color: white;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+.tip-card{
+  background: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+h2{
+  padding: 20px;
+}
+

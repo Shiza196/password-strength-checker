@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength Checker</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://img.magnific.com/free-vector/shield_78370-582.jpg?semt=ais_hybrid&w=740&q=80" alt="password Logo" class="logo-img"  height="60px"/>
+      <p>SecurePaas</p></div>
+      <nav class="navbar">
+        <a href="#" id="nav-home">Home</a>
+        <a href="#" id="nav-checker">Checker</a>
+        <a href="#" id="nav-tips">Tips</a>
+        <div id="home-section"></div>
+       <div id="checker-section"></div>
+       <div id="tips-section"></div>
+
+</nav>
+<button id="checkBtn">Check Password</button>
+<p id="final-result"></p>
+</header>
+<body>
+  <section class="hero">
+    <h2>Is Your Password Strong?</h2>
+    <p>
+      Test your password strength instantly and get simple tips to make it safer
+    </p>
+<div class="card">
+
+<h5>
+  Enter your password
+</h5>
+<input type="password" id="passwordInput" placeholder="">
+
+  <p><b>Password Strength:</b> <span id="strength-text"></span></p>
+
+<div class="meter">
+  <div class="bar"></div>
+  <div class="bar"></div>
+  <div class="bar"></div>
+  <div class="bar"></div>
+</div>
+<h5>
+    Password Checklist:
+  </h5>
+
+
+<ul class="checklist">
+  <li id="rule-length">At least 8 characters</li>
+  <li id="rule-number">Contains a number</li>
+  <li id="rule-special">Contains a special character</li>
+  <li id="rule-common">Not a common password</li>
+</ul>
+
+</div>
+<h4>
+  Quick Tips
+</h4>
+<div class="tips">
+  <div class="tip-card">
+<p><b>Use a mix of letters</b><br>
+Combine uppercase, lowercase<br>and letters.</p></div>
+<div class="tip-card">
+<p><b>Avoid personal info</b><br>
+Skip birthdays, names, or<br>common phrases.</p></div>
+<div class="tip-card">
+<p><b>Use a password manager</b><br>
+Store and generate strong <br>passwords safely.</p></div>
+</div>
+</div>
+ </section>
+<footer>
+  <hr>
+&copy 2026 SecurePass . All rights reserved . Privacy . Terms . Support
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
